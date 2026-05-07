@@ -1,2 +1,7 @@
-# demo-estudio-juridico-lee-asociados
-Demo web para Estudio Juridico Lee &amp; Asociados — diseñada por eterlab.
+# Estudio Juridico Lee & Asociados
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
